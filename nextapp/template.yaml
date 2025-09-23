@@ -41,10 +41,10 @@ spec:
       name: Publish
       action: publish:github
       input:
-        allowedHosts:
-          - github.com
+        # allowedHosts:
+        #   - github.com
         description: This is ${{ parameters.component_id }}
-        repoUrl: github.com?owner=PrateekVA&repo=${{parameters.component_id}}
+        repoUrl: https://github.com/PrateekVA/${{parameters.component_id }}.git
         protectDefaultBranch: false
         # repoVisibility: public
 
