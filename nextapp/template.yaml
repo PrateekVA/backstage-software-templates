@@ -43,8 +43,8 @@ spec:
       input:
         # allowedHosts:
         #   - github.com
-        description: This is ${{ parameters.component_id }}
-        repoUrl: 'github.com?repo=python-app-1&owner=PrateekVA'
+        description: This is ${{parameters.component_id}}
+        repoUrl: 'github.com?repo=${{parameters.component_id}}&owner=PrateekVA'
         protectDefaultBranch: false
         repoVisibility: public
 
