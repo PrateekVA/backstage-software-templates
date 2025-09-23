@@ -44,7 +44,7 @@ spec:
         # allowedHosts:
         #   - github.com
         description: This is ${{ parameters.component_id }}
-        repoUrl: 'https://github.com/PrateekVA/python-app-1'
+        repoUrl: 'https://github.com/PrateekVA/python-app-1.git'
         protectDefaultBranch: false
         repoVisibility: public
 
