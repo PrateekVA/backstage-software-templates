@@ -44,7 +44,7 @@ spec:
         # allowedHosts:
         #   - github.com
         description: This is ${{parameters.component_id}}
-        repoUrl: 'github.com?repo=Pop&owner=PrateekVA'
+        repoUrl: 'github.com?repo=${{parameters.component_id}}&owner=PrateekVA'
         protectDefaultBranch: false
         repoVisibility: public
 
