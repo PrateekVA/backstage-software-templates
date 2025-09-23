@@ -44,9 +44,9 @@ spec:
         # allowedHosts:
         #   - github.com
         description: This is ${{ parameters.component_id }}
-        repoUrl: https://github.com/PrateekVA/${{parameters.component_id }}.git
+        repoUrl: https://github.com/PrateekVA/${{ parameters.component_id }}.git
         protectDefaultBranch: false
-        # repoVisibility: public
+        repoVisibility: public
 
     - id: register
       name: Register
